@@ -1,5 +1,5 @@
 # Caffeine-Nueral-Network
-A neural network that trains on your caffeine habits.
+A neural network that trains on your caffeine habits. (Note that this project was made using AI)
 
 A small neural network, built from scratch with NumPy, that learns from your own daily logs how the timing of caffeine affects your focus and your sleep. It then suggests how to spread your drinks across the day.
 
